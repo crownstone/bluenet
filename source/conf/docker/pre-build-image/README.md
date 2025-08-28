@@ -31,7 +31,7 @@ It is created by something like:
 
 ```
 echo $CR_PAT | docker login ghcr.io -u $GITHUB_USERNAME --password-stdin
-docker-squash --tag bluenet ghrc.io/crownstone/bluenet:latest
+docker-squash --tag bluenet ghcr.io/crownstone/bluenet:latest
 docker tag bluenet:latest ghcr.io/crownstone/bluenet:latest
 docker push ghcr.io/crownstone/bluenet:latest
 ```
